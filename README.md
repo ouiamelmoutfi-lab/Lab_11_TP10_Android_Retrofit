@@ -22,4 +22,4 @@ Un clic sur **Ajouter** avec un solde vide affiche l’erreur de saisie et garde
 
 ![Champ du solde signalé dans le formulaire](captures/04-validation.png)
 
-[Énoncé du TP 10](https://mliaedu.toubkalit.com/student/courses/7/labs/164)
+
